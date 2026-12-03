@@ -349,7 +349,7 @@ The major is interdisciplinary and requires that the students take courses in th
 2. Participation in one overseas study program in Asia:  
 
 -	a Coe foreign exchange program (Chiang Mai University or Rangsit University of Thailand, Nagoya-Gakuin University of Japan, Kongju National University or Sookmyung University in South Korea, or Jinan University in China)  
-- Coe’s Asia Term (see @sec-asia-term)  
+- Coe’s Asia Term [See Asia Term](#asia-term)  
 
 3. **Four** courses, chosen from the following, in consultation with the Asian Studies administrative coordinator:  
 
